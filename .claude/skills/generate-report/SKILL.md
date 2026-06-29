@@ -1,0 +1,1 @@
+# /weekly-report Generate this week's report. ## Steps 1. Run the dev server if not running 2. Call /api/github to fetch commits since last Monday 3. Call /api/summarize to generate the report 4. Open the report page in browser 5.Show the shareable URL
